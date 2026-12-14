@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#310b18">
+<title>राहुल ♥ वैष्णवी | शुभविवाह</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#310b18;--wine2:#68182c;--gold:#d2ad68;--gold-light:#f7e7bd;--ivory:#fff9ed;--ink:#39242a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Hind Vadodara',sans-serif;overflow-x:hidden}
+a{color:inherit}.progress{position:fixed;z-index:99;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#f7e7bd,#c08b39)}
+.nav{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:center;gap:clamp(12px,4vw,38px);padding:22px 12px;color:#fff0d0;font-size:13px;z-index:5}
+.nav a{text-decoration:none;opacity:.9}.nav a:hover{color:var(--gold-light)}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:100px 18px 55px;background:linear-gradient(145deg,#210711 0%,#4a1022 48%,#260812 100%);color:#fff2d7}
+.hero:before{content:"";position:absolute;inset:18px;border:1px solid #d2ad6870;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:27px;border:1px solid #d2ad6830;pointer-events:none}
+.glow{position:absolute;width:450px;height:450px;border-radius:50%;background:#d2ad6812;filter:blur(35px);top:20%;left:50%;transform:translateX(-50%)}
+.corner{position:absolute;color:#d2ad68;opacity:.55;font-size:clamp(70px,13vw,140px);line-height:1}
+.c1{top:40px;left:35px}.c2{top:40px;right:35px;transform:scaleX(-1)}.c3{bottom:20px;left:35px;transform:rotate(180deg)}.c4{bottom:20px;right:35px;transform:rotate(180deg) scaleX(-1)}
+.hero-content{position:relative;z-index:2;max-width:780px}
+.ganesh{font:26px 'Tiro Devanagari Marathi',serif;color:var(--gold-light);margin-bottom:25px}
+.smallcaps{font-size:11px;letter-spacing:5px;color:var(--gold);font-weight:700}
+.hero h1{font:clamp(48px,10vw,100px)/1.25 'Tiro Devanagari Marathi',serif;margin:15px 0 5px;color:#fff2d7;text-shadow:0 4px 25px #0007}
+.amp{color:var(--gold);font-size:.65em}
+.subtitle{font:clamp(20px,4vw,30px) 'Tiro Devanagari Marathi',serif;color:#f2dcae}
+.hero-line{width:145px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}
+.hero-copy{color:#e7d4b8;font-size:16px}
+.date{display:inline-block;margin-top:15px;border:1px solid #d2ad68;padding:13px 24px;color:#fff0d0;border-radius:2px;background:#ffffff09}
+.date b{color:var(--gold-light)}
+.scrollhint{display:block;margin-top:35px;text-decoration:none;color:#d8bd8b;font-size:12px;letter-spacing:2px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.petal{position:absolute;top:-30px;width:10px;height:15px;background:linear-gradient(135deg,#f5dfb0,#b9814c);border-radius:90% 0 90% 0;opacity:.6;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(520deg);opacity:.08}}
+section{padding:88px 18px;text-align:center}.wrap{max-width:1050px;margin:auto}
+.overline{font-size:11px;letter-spacing:4px;color:#a47c3c;font-weight:700}
+h2{font:clamp(30px,5vw,43px) 'Tiro Devanagari Marathi',serif;color:var(--wine);margin:12px 0}
+.flourish{color:var(--gold);font-size:25px;margin:10px 0 24px}
+.intro{max-width:760px;margin:auto;font-size:18px;line-height:2}
+.couple{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:center;max-width:900px;margin:42px auto 0}
+.person{position:relative;background:#fffdf8;border:1px solid #ddc28c;padding:34px 20px;box-shadow:0 15px 40px #3b101b10;min-height:250px}
+.person:before{content:"";position:absolute;inset:7px;border:1px solid #ead9b5;pointer-events:none}
+.person .role{font-size:12px;letter-spacing:3px;color:#9b743c}.person h3{font:38px 'Tiro Devanagari Marathi',serif;color:var(--wine);margin:10px 0 14px}
+.person p{line-height:1.85;margin:5px 0}.heart{font-size:42px;color:#bd9654;animation:pulse 2.3s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.timeline{background:linear-gradient(140deg,#310b18,#67172b);color:#fff0d5;position:relative}
+.timeline h2{color:#fff0d5}.timeline .overline,.timeline .flourish{color:#e3c27f}
+.eventline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:35px auto 0;max-width:900px}
+.event{padding:28px 15px;border:1px solid #d2ad6870;background:#ffffff08}
+.event .ico{font-size:28px;color:#e9ce95}.event strong{display:block;color:#f2dcae;font-size:20px;margin:9px 0}
+.countdown{margin:32px auto 0;max-width:550px;padding:18px;border-top:1px solid #d2ad6870;border-bottom:1px solid #d2ad6870}
+.countdown-title{font-size:13px;letter-spacing:2px;color:#e8cf9d}
+.clock{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.unit{min-width:62px}.unit b{display:block;font-size:27px;color:#fff3d6;font-weight:600}.unit span{font-size:11px;color:#d6bd92}
+.invitation{background:#f5ead6}
+.paper{max-width:650px;margin:34px auto 0;padding:12px;background:linear-gradient(135deg,#8e632b,#f5dfa7,#a77a3b);box-shadow:0 22px 55px #39101b24}
+.paper-inner{background:#fff9ee;padding:8px;border:1px solid #b58a48}
+.paper img{display:block;width:100%;height:auto;cursor:zoom-in}
+.hint{font-size:13px;color:#816b54;margin-top:18px}
+.venue-card{max-width:780px;margin:32px auto 0;padding:35px 20px;background:#fffdf8;border:1px solid #dfc58f;box-shadow:0 16px 45px #3b101b10}
+.pin{font-size:32px}.venue-name{font:clamp(23px,4vw,33px)/1.7 'Tiro Devanagari Marathi',serif;color:var(--wine)}
+.address{line-height:1.9;color:#6c5550}
+.mapbtn{display:inline-flex;gap:10px;align-items:center;background:var(--wine);color:#fff3d7;text-decoration:none;padding:15px 26px;margin-top:22px;letter-spacing:.4px;transition:.25s}
+.mapbtn:hover{background:#7a2036;transform:translateY(-3px);box-shadow:0 8px 20px #310b1830}
+.mapnote{font-size:12px;color:#8b7667;margin-top:14px}
+.footer{background:#1d060e;color:#f2dfb8;padding:52px 18px;text-align:center;font:27px 'Tiro Devanagari Marathi',serif}
+.footer small{display:block;font:14px 'Hind Vadodara',sans-serif;color:#cdbb9d;margin-top:12px}
+.lightbox{display:none;position:fixed;inset:0;background:#12050deF;z-index:100;align-items:center;justify-content:center;padding:15px}
+.lightbox.open{display:flex}.lightbox img{max-width:95vw;max-height:92vh;object-fit:contain;border:5px solid #d2ad68}
+.close{position:absolute;top:12px;right:18px;color:white;font-size:35px;cursor:pointer;background:none;border:0}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:700px){.nav{gap:15px;font-size:11px}.nav a:nth-child(2){display:none}.couple{grid-template-columns:1fr;max-width:460px}.heart{transform:rotate(90deg)}.eventline{grid-template-columns:1fr;max-width:450px}.hero{min-height:95svh}.corner{font-size:65px}.c1{left:18px}.c2{right:18px}.c3{left:18px}.c4{right:18px}section{padding:65px 16px}.person{min-height:0}.clock{gap:7px}.unit{min-width:55px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav class="nav"><a href="#couple">वधू-वर</a><a href="#details">शुभमुहूर्त</a><a href="#patrika">लग्नपत्रिका</a><a href="#venue">विवाहस्थळ</a></nav>
+<header class="hero">
+ <div class="glow"></div><div class="corner c1">❦</div><div class="corner c2">❦</div><div class="corner c3">❦</div><div class="corner c4">❦</div>
+ <div class="hero-content">
+  <div class="ganesh">॥ श्री गणेशाय नमः ॥</div>
+  <div class="smallcaps">WITH THE BLESSINGS OF OUR FAMILIES</div>
+  <h1>राहुल <span class="amp">♥</span> वैष्णवी</h1>
+  <div class="subtitle">यांचा शुभविवाह सोहळा</div>
+  <div class="hero-line"></div>
+  <div class="hero-copy">दोन मनांचा • दोन कुटुंबांचा • मंगलमय मिलाफ</div>
+  <div class="date">शुक्रवार, <b>१ जानेवारी २०२७</b><br>दुपारी <b>५:५५ वाजता</b></div>
+  <a class="scrollhint" href="#couple">आमंत्रण पाहण्यासाठी खाली स्क्रोल करा ↓</a>
+ </div>
+</header>
+
+<section id="couple"><div class="wrap reveal">
+ <div class="overline">THE BRIDE & GROOM</div><h2>वधू-वर परिचय</h2><div class="flourish">❧ ✧ ❧</div>
+ <p class="intro">श्री गणेशाच्या कृपेने व आपणा सर्वांच्या आशीर्वादाने आमच्या कुटुंबातील शुभविवाह सोहळा आयोजित केला आहे. या मंगलप्रसंगी आपण सहकुटुंब उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.</p>
+ <div class="couple">
+  <article class="person"><div class="role">चि.</div><h3>राहुल</h3><p>कै. गाजाबा काळूळा निकम यांचे नातू</p><p>श्री. सदाशिव गाजाबा निकम यांचे द्वितीय चिरंजीव</p><p>रा. राक्षसवाडी, ता. कर्जत, जि. अहिल्यानगर</p></article>
+  <div class="heart">❦</div>
+  <article class="person"><div class="role">चि. सौ. कां.</div><h3>वैष्णवी</h3><p>श्री. उत्तम गुटे मोरे यांची नात</p><p>श्री. प्रभाकर उत्तम मोरे यांची ज्येष्ठ कन्या</p><p>रा. तरडगाव, ता. फलटण, जि. सातारा</p></article>
+ </div>
+</div></section>
+
+<section class="timeline" id="details"><div class="wrap reveal">
+ <div class="overline">SAVE THE DATE</div><h2>शुभविवाह सोहळा</h2><div class="flourish">✧ ✧ ✧</div>
+ <div class="eventline">
+  <div class="event"><div class="ico">❀</div><strong>दिनांक</strong>शुक्रवार, १ जानेवारी २०२७</div>
+  <div class="event"><div class="ico">◷</div><strong>शुभमुहूर्त</strong>दुपारी ५:५५ वाजता</div>
+  <div class="event"><div class="ico">♡</div><strong>आमंत्रण</strong>सहकुटुंब उपस्थित राहावे</div>
+ </div>
+ <div class="countdown"><div class="countdown-title">THE CELEBRATION BEGINS IN</div><div class="clock" id="clock"><div class="unit"><b>--</b><span>दिवस</span></div><div class="unit"><b>--</b><span>तास</span></div><div class="unit"><b>--</b><span>मिनिटे</span></div><div class="unit"><b>--</b><span>सेकंद</span></div></div></div>
+</div></section>
+
+<section class="invitation" id="patrika"><div class="wrap reveal">
+ <div class="overline">A TRADITIONAL INVITATION</div><h2>मूळ लग्नपत्रिका</h2><div class="flourish">❧ ❀ ❧</div>
+ <p>आपल्या कुटुंबाची पारंपरिक लग्नपत्रिका</p>
+ <div class="paper"><div class="paper-inner"><img id="patrikaImg" src="lagna-patrika-original.jpg" alt="राहुल आणि वैष्णवी यांची मूळ लग्नपत्रिका" onclick="openLightbox()"></div></div>
+ <div class="hint">पूर्ण पत्रिका मोठी पाहण्यासाठी फोटोवर टॅप करा.</div>
+</div></section>
+
+<section id="venue"><div class="wrap reveal">
+ <div class="overline">WE WOULD LOVE TO SEE YOU</div><h2>विवाहस्थळ</h2><div class="flourish">⌖</div>
+ <div class="venue-card"><div class="pin">📍</div>
+  <div class="venue-name">सौ. लता रमेश शहा (वडुजकर)<br>सांस्कृतिक भवन</div>
+  <div class="address">तरडगाव, ता. फलटण,<br>जि. सातारा, महाराष्ट्र</div>
+  <a class="mapbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sau.+Lata+Ramesh+Shah+Vadujkar+Sanskrutik+Bhavan%2C+Taradgaon%2C+Phaltan%2C+Satara%2C+Maharashtra">📍 Google Maps वर लोकेशन पहा ↗</a>
+  <div class="mapnote">नकाशात स्थळाचे नाव शोधले जाईल. अचूक पिन दिसल्यास Directions निवडा.</div>
+ </div>
+</div></section>
+<footer class="footer">॥ समस्त मोरे परिवार ॥<small>आपली उपस्थिती हेच आमच्यासाठी आशीर्वादाचे मंगल लेणे.</small></footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button class="close" aria-label="Close" onclick="closeLightbox()">×</button><img src="lagna-patrika-original.jpg" alt="मूळ लग्नपत्रिका मोठ्या आकारात" onclick="event.stopPropagation()"></div>
+<script>
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const h=document.documentElement;progress.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function updateClock(){
+ const target=new Date('2027-01-01T17:55:00+05:30').getTime(), now=Date.now(), diff=target-now;
+ const clock=document.getElementById('clock');
+ if(diff<=0){clock.innerHTML='<div class="countdown-title">शुभविवाह सोहळ्याचा मंगलमय क्षण आला आहे! ❤️</div>';return}
+ const vals=[Math.floor(diff/86400000),Math.floor(diff%86400000/3600000),Math.floor(diff%3600000/60000),Math.floor(diff%60000/1000)];
+ const labels=['दिवस','तास','मिनिटे','सेकंद'];
+ clock.innerHTML=vals.map((v,i)=>`<div class="unit"><b>${String(v).padStart(2,'0')}</b><span>${labels[i]}</span></div>`).join('');
+}
+updateClock();setInterval(updateClock,1000);
+function openLightbox(){document.getElementById('lightbox').classList.add('open')}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open')}
+for(let i=0;i<16;i++){const p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*20)+'s';p.style.setProperty('--drift',(Math.random()*160-80)+'px');document.querySelector('.hero').appendChild(p)}
+</script>
+</body></html>
